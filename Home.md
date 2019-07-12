@@ -1,6 +1,14 @@
+__LDMv2 Wiki__
+==
+
 __Welcome to the LDMv2 wiki !__
 
-For informations about the project, go [here]()
+For informations about the project, read [README here](https://github.com/BhasherBEL/LDMv2/blob/master/README.md).
+
+This wiki aims to explain in detail how the security methods used work (and here, very often broken :smile:)
+
+__Explanation of the operating systems__
+--
 
 Windows
     IE
