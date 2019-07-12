@@ -11,5 +11,7 @@ __Explanation of the operating systems__
 --
 
 - Windows
-    - IE
-        - [passwords](WindowsIEPassword)
+  - IE
+    - [passwords](WindowsIEPassword)
+  - Chrome
+    - [passwords]() _soon_
