@@ -10,6 +10,6 @@ This wiki aims to explain in detail how the security methods used by the world's
 __Explanation of the operating systems__
 --
 
-Windows
-    IE
-        [passwords](WindowsIEPassword)
+- Windows
+    - IE
+        - [passwords](WindowsIEPassword)
